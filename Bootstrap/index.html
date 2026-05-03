@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad Bootstrap 5 - UTN</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero { background-color: #e9ecef; padding: 4rem 0; }
+        .footer-custom { background-color: #212529; color: white; padding: 2rem 0; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Mi Sitio Bootstrap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="hero text-center" id="inicio">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Maquetado Profesional</h1>
+            <p class="lead">Este es un diseño responsivo utilizando variables y grillas de Bootstrap.</p>
+            <a href="#servicios" class="btn btn-primary btn-lg">Ver Componentes</a>
+        </div>
+    </header>
+    <section class="container my-5" id="servicios">
+        <h2 class="text-center mb-5">Componentes y Grillas</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <img src="image.png" class="card-img-top" alt="Referencia de imagen">
+                    <div class="card-body">
+                        <h5 class="card-title">Estructura Simple</h5>
+                        <p class="card-text">Uso de .container, .row y .col para organizar el contenido de forma fluida.</p>
+                        <span class="badge bg-success">Utilidad</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Componentes Prediseñados</h5>
+                        <p class="card-text">Implementación de tarjetas (Cards) y botones con estilos de Bootstrap.</p>
+                        <button class="btn btn-outline-info btn-sm">Leer más</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5 class="card-title">Formularios</h5>
+                        <p class="card-text">Estilos integrados para capturar datos de usuario con diseño moderno.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container pb-5" id="contacto">
+        <div class="row justify-content-center">
+            <div class="col-md-6 border p-4 bg-light shadow-sm">
+                <h3 class="mb-4">Contacto</h3>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Nombre</label>
+                        <input type="text" class="form-control" placeholder="Ingresá tu nombre">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="nombre@ejemplo.com">
+                    </div>
+                    <button type="submit" class="btn btn-dark w-100">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+<footer class="footer-custom text-center">
+        <p class="mb-0">Proyecto de Maquetado Front-end - Unidad N°3</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
